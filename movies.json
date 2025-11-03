@@ -1,0 +1,34 @@
+[
+  {
+    "title": "The Last Horizon",
+    "year": 2023,
+    "genres": ["Sci-Fi", "Drama"],
+    "overview": "A scientist journeys across the ruined cities to restore communication and finds unexpected community.",
+    "poster": "https://via.placeholder.com/400x600?text=The+Last+Horizon",
+    "rating": "7.6"
+  },
+  {
+    "title": "Midnight Bloom",
+    "year": 2021,
+    "genres": ["Romance", "Comedy"],
+    "overview": "Two florists compete for a big contract and discover they make a perfect team.",
+    "poster": "https://via.placeholder.com/400x600?text=Midnight+Bloom",
+    "rating": "6.9"
+  },
+  {
+    "title": "Ocean Ward",
+    "year": 2019,
+    "genres": ["Adventure", "Family"],
+    "overview": "A small crew sails to protect a fragile island ecosystem, confronting poachers and storms.",
+    "poster": "https://via.placeholder.com/400x600?text=Ocean+Ward",
+    "rating": "7.2"
+  },
+  {
+    "title": "Pixels of War",
+    "year": 2018,
+    "genres": ["Action", "Thriller"],
+    "overview": "A hacker-turned-hero must stop a cyberweapon that could collapse the global economy.",
+    "poster": "https://via.placeholder.com/400x600?text=Pixels+of+War",
+    "rating": "7.0"
+  }
+]

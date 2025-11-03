@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Movie Explorer</h1>
+    <p class="tagline">Search. Explore. Pick a movie.</p>
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Search movies (title, year, genre)..." />
+      <select id="sortSelect" aria-label="Sort movies">
+        <option value="relevance">Sort: Relevance</option>
+        <option value="title">Title (A–Z)</option>
+        <option value="year-desc">Year (new → old)</option>
+        <option value="year-asc">Year (old → new)</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="movie-grid" aria-live="polite"></section>
+    <div id="empty" class="empty" hidden>No movies found.</div>
+  </main>
+
+  <!-- Modal for details -->
+  <dialog id="detailModal" aria-hidden="true">
+    <button id="closeModal" class="close-btn" aria-label="Close details">✕</button>
+    <div class="modal-content">
+      <figure>
+        <img id="modalPoster" alt="" />
+        <figcaption id="modalTitle"></figcaption>
+      </figure>
+      <div id="modalBody">
+        <p id="modalOverview"></p>
+        <ul class="meta">
+          <li><strong>Year:</strong> <span id="modalYear"></span></li>
+          <li><strong>Genres:</strong> <span id="modalGenres"></span></li>
+          <li><strong>Rating:</strong> <span id="modalRating"></span></li>
+        </ul>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <small>Built with ♥ using Cursor + AI — deploy to GitHub Pages</small>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
